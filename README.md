@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Webshop
 
 Next.js 15 (App Router) + TanStack Query + Supabase. Deploy na Vercel.
@@ -46,3 +47,6 @@ gh repo create webshop --private --source=. --push
 - Passo 5: Stripe Checkout, webhook que cria a encomenda e abate stock (com a service role).
 - Passo 6: painel de admin.
 - Substituir os produtos de exemplo, o nome "Loja" e a aparência.
+=======
+# store
+>>>>>>> 1cbb2cdf9d6880668b3f05e938d4dd568ec461ed
